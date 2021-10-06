@@ -32,3 +32,18 @@ Other,
 6. **Reusable Codes** 
 #### 1. Introduction
 </h1>Incremental game merupakan sebuah game casual dimana player memiliki tujuan untuk mengumpulkan gold sebanyak mungkin untuk meningkatkan progressnya didalam game. Player dapat men-tap / menyentuh koin untuk menghasilkan gold lebih banyak agar dapat memperkaya player.
+
+***
+
+1.1. **Purpose & Objective**
+Game ini ditargetkan untuk pemain casual yang memainkan game di sela – sela aktifitas atau ketika pemain sedang bosan dan tidak tahu mau melakukan apa. Target utama dari game ini adalah mengumpulkan gold sebanyak mungkin dengan melakukan tap pada koin untuk mengupgrade ke role – role (unlock achievement) tertentu yang tersedia didalam game. Semakin tinggi role yang diraih, maka tambahan bonus gold per click / second juga akan semakin besar.
+
+***
+1.2. **Project Scope**
+Pada game ini, di implementasikan fitur – fitur berikut :
+
+*  Fitur collect per second untuk tambahan gold player.
+*  Tap To Earn gold
+*  Upgrade role / level
+*  Tambahan gold untuk setiap role yang diraih
+*  Implementasi firebase (save local / cloud )
