@@ -30,3 +30,5 @@ Server,
 Database,
 Other,
 6. **Reusable Codes** 
+#### 1. Introduction
+</h1>Incremental game merupakan sebuah game casual dimana player memiliki tujuan untuk mengumpulkan gold sebanyak mungkin untuk meningkatkan progressnya didalam game. Player dapat men-tap / menyentuh koin untuk menghasilkan gold lebih banyak agar dapat memperkaya player.
