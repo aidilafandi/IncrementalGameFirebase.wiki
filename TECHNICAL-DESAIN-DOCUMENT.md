@@ -46,3 +46,40 @@ Incremental game merupakan sebuah game casual dimana player memiliki tujuan untu
 *  Upgrade role / level
 *  Tambahan gold untuk setiap role yang diraih
 *  Implementasi firebase (save local / cloud )
+<br></br>
+#### 2. Technical Overview
+2.1. **Target System Requirement**
+*  Platform / OS : Android 4.1 API Level
+*  RAM : 512 MB
+<br> </br>
+<br> </br>
+2.2. **Tool Used**
+<br></br>
+
+|   Users	|        Tool           |	Use        |
+|---------------|-----------------------|------------------|
+|Programmer	|Firebase SDK	        |Firebase SDK 8.3.0|
+|Programmer	|Android JDK	        |OpenJDK 1.8.0_152 |
+|Programmer	|Unity	                |Ver. 2018.3.3f1   |
+|Programmer	|API Compatibility Level|.NET 4x           |
+|Programmer	|Build System	        |Gradle            |
+
+2.3. **Engines & Middleware**
+<br></br>
+Game dibuat dengan menggunakan game engine Unity 2D dan tidak diterapkan physic didalam game.
+<br></br>
+<br></br>
+2.4. **File Format**
+<br></br>
+|Assets	 |.png	|Image | Used In Game |
+---------|------|------|--------------|
+|Script  |Code	|.cs   | Game Script  |
+|Font	 |.tff	|Font  | Used In Game |
+
+2.5. **Technical Code**
+<br></br>
+
+2.5.1. Technical Specification
+|Platform	        |Android Mobile|
+------------------------|--------------|
+|Programming Languange	|C#            |
