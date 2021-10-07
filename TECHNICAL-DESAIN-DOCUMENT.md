@@ -9,39 +9,38 @@
 ### Table Of Content
 **Content Version History**
 1. **Introduction**
-Purpose & Objective.
+<br>Purpose & Objective.</br>
 2. **Technical Overview**
-Target System Requirement,
-Tools Used,
-Engines & Middleware,
-File Format,
-Technical Code.
+<br>Target System Requirement</br>
+<br>Tools Used</br>
+<br>Engines & Middleware</br>
+<br>File Format</br>
+<br>Technical Code</br>
 3. **Technical Feature**
-Collect Per Second,
-Tap To Earn Gold,
-Upgrade Role / Level,
-Gold Tambahan Untuk Level Tertentu,
-Implementasi Firebase.
+<br>Collect Per Second</br>
+<br>Tap To Earn Gold</br>
+<br>Upgrade Role / Level</br>
+<br>Gold Tambahan Untuk Level Tertentu</br>
+<br>Implementasi Firebase</br>
 4. **Technical Design**
-Class Diagram,
-Activity Diagram.
+<br>Class Diagram</br>
+<br>Activity Diagram</br>
 5. **Administrative Data**
-Server,
-Database,
-Other,
-6. **Reusable Codes** 
+<br>Server</br>
+<br>Database</br>
+<br>Other</br>
+6. **Reusable Codes**
+<br></br> 
 #### 1. Introduction
-</h1>Incremental game merupakan sebuah game casual dimana player memiliki tujuan untuk mengumpulkan gold sebanyak mungkin untuk meningkatkan progressnya didalam game. Player dapat men-tap / menyentuh koin untuk menghasilkan gold lebih banyak agar dapat memperkaya player.
+Incremental game merupakan sebuah game casual dimana player memiliki tujuan untuk mengumpulkan gold sebanyak mungkin untuk meningkatkan progressnya didalam game. Player dapat men-tap / menyentuh koin untuk menghasilkan gold lebih banyak agar dapat memperkaya player.
+<br></br>
 
-***
+1.1 **Purpose & Objective**
+<br>Game ini ditargetkan untuk pemain casual yang memainkan game di sela – sela aktifitas atau ketika pemain sedang bosan dan tidak tahu mau melakukan apa. Target utama dari game ini adalah mengumpulkan gold sebanyak mungkin dengan melakukan tap pada koin untuk mengupgrade ke role – role (unlock achievement) tertentu yang tersedia didalam game. Semakin tinggi role yang diraih, maka tambahan bonus gold per click / second juga akan semakin besar.</br>
+<br></br>
 
-1.1. **Purpose & Objective**
-Game ini ditargetkan untuk pemain casual yang memainkan game di sela – sela aktifitas atau ketika pemain sedang bosan dan tidak tahu mau melakukan apa. Target utama dari game ini adalah mengumpulkan gold sebanyak mungkin dengan melakukan tap pada koin untuk mengupgrade ke role – role (unlock achievement) tertentu yang tersedia didalam game. Semakin tinggi role yang diraih, maka tambahan bonus gold per click / second juga akan semakin besar.
-
-***
-1.2. **Project Scope**
-Pada game ini, di implementasikan fitur – fitur berikut :
-
+1.2 **Project Scope**
+<br>Pada game ini, di implementasikan fitur – fitur berikut :</br>
 *  Fitur collect per second untuk tambahan gold player.
 *  Tap To Earn gold
 *  Upgrade role / level
