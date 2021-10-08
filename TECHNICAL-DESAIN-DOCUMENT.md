@@ -166,7 +166,35 @@ Game dibuat dengan menggunakan game engine Unity 2D dan tidak diterapkan physic 
 #### 4. Technical Design
 4.1. **Class Diagram**
 ![ClassDiagram](https://user-images.githubusercontent.com/90759395/136559690-a43761ea-eba9-43e4-aed5-7e6e14a3c86d.png)
+<br></br>
+
+
 4.2. **Activity Diagram**
+<br></br>
+![Activity Diagram](https://user-images.githubusercontent.com/90759395/136560564-b39b22ba-f9d8-45b1-93c9-82ec338a030d.png)
+#### 5. Administrative Data
+5.1. **Server**
+|  Item	        |  Value	                           |  Note           |
+----------------|------------------------------------------|-----------------|
+|Host IP	|Tidak ada	                           |Tidak ada        |
+|Domain Name	|aidil afandi-incremental-game.appspot.com |Storage Bucket   |
+|Username	|aidilafandi83@gmail.com	           |Username Firebase|
+------------------------------------------------------------------------------
 
-
-
+5.2. **Database**
+|Item	        |   Value	                             |    Note             |
+----------------|--------------------------------------------|---------------------|
+|Host IP	|Tidak ada	                             |   Tidak ada         |
+||Domain Name	|aidilafandi-incremental-game.appspot.com    |   Storage Bucket    |
+|Username	|aidilafandi83@gmail.com	             |   Username Firebase |
+|DB Username	|Tidak ada	                             |   Tidak ada         |  
+|DB Password	|Tidak ada	                             |   Tidak ada         |
+------------------------------------------------------------------------------------
+5.3. **Other**
+|        Item	        |    Value	|    Note     |
+------------------------|---------------|-------------|
+|Google Store Account	|  Tidak ada	|  Tidak ada  |
+|Apple Developer ID	|  Tidak ada	|  Tidak ada  |
+|Username	        |  Tidak ada	|  Tidak ada  |
+#### 6. Reusable Codes
+Dalam project ini tidak ada Reusable Codes.
