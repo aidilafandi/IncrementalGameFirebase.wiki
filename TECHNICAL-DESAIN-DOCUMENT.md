@@ -171,7 +171,7 @@ Game dibuat dengan menggunakan game engine Unity 2D dan tidak diterapkan physic 
 
 4.2. **Activity Diagram**
 <br></br>
-![Activity Diagram](https://user-images.githubusercontent.com/90759395/136560564-b39b22ba-f9d8-45b1-93c9-82ec338a030d.png)
+![Activity Diagram](https://user-images.githubusercontent.com/90759395/139579673-4c5061bc-e979-42ed-bb6c-4495de17b900.png)
 #### 5. Administrative Data
 5.1. **Server**
 |  Item	        |  Value	                           |  Note           |
