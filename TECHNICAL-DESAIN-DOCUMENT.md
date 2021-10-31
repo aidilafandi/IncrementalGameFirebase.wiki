@@ -165,7 +165,7 @@ Game dibuat dengan menggunakan game engine Unity 2D dan tidak diterapkan physic 
 
 #### 4. Technical Design
 4.1. **Class Diagram**
-![ClassDiagram](https://user-images.githubusercontent.com/90759395/136559690-a43761ea-eba9-43e4-aed5-7e6e14a3c86d.png)
+![ClassDiagram](https://user-images.githubusercontent.com/90759395/139579607-b745c215-8aed-4d8f-a7ed-648fab463d2c.png)
 <br></br>
 
 
